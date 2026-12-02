@@ -4,6 +4,10 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=86d3f3a95c324c9479bd8986968f4327"
 # ev-cli move to everest-core, include the version from there in this recipe
 require ../everest/everest-core_2025.12.1.inc
 
+# Keep ev-cli new enough for the ev-cli version required by the current
+# everest-core workspace.
+SRCREV = "48f4239ba40ba3ef6109ef52e9c4758d0d8e4675"
+
 SETUPTOOLS_SETUP_PATH = "${S}/applications/utils/ev-dev-tools"
 
 inherit setuptools3

@@ -10,8 +10,9 @@ SRC_URI = "gitsm://github.com/biojppm/rapidyaml.git;branch=master;protocol=https
 inherit cmake
 
 #S = "${WORKDIR}/git"
-PV = "v0.10.0"
+PE = "1"
+PV = "0.11.1"
 
-SRCREV = "653eac9741c7728f2a87435b981737894149e002"
+SRCREV = "119b6042064d3828819e428e32e5a0f3035d5643"
 
 EXTRA_OECMAKE += "-DBUILD_SHARED_LIBS=ON"
